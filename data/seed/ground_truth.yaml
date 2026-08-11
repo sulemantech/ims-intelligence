@@ -1,0 +1,173 @@
+seed: 42
+as_of: '2026-08-11'
+problem_count: 26
+problems:
+- problem_code: expired_training_01
+  category: training
+  table: training_records
+  record_id: 99
+  expected_severity: high
+  description: Training record 99 certificate expired 2026-06-05.
+- problem_code: expired_training_02
+  category: training
+  table: training_records
+  record_id: 86
+  expected_severity: high
+  description: Training record 86 certificate expired 2026-05-22.
+- problem_code: expired_training_03
+  category: training
+  table: training_records
+  record_id: 61
+  expected_severity: high
+  description: Training record 61 certificate expired 2026-05-23.
+- problem_code: expired_training_04
+  category: training
+  table: training_records
+  record_id: 11
+  expected_severity: high
+  description: Training record 11 certificate expired 2026-07-01.
+- problem_code: expired_training_05
+  category: training
+  table: training_records
+  record_id: 131
+  expected_severity: high
+  description: Training record 131 certificate expired 2026-07-20.
+- problem_code: overdue_action_01
+  category: corrective_action
+  table: corrective_actions
+  record_id: 20
+  expected_severity: high
+  description: Corrective action 20 ('Close out incident investigation findings')
+    overdue since 2026-07-23.
+- problem_code: overdue_action_02
+  category: corrective_action
+  table: corrective_actions
+  record_id: 4
+  expected_severity: high
+  description: Corrective action 4 ('Follow up client complaint resolution') overdue
+    since 2026-08-02.
+- problem_code: overdue_action_03
+  category: corrective_action
+  table: corrective_actions
+  record_id: 40
+  expected_severity: high
+  description: Corrective action 40 ('Implement additional risk control measure')
+    overdue since 2026-08-03.
+- problem_code: risk_review_overdue_01
+  category: risk
+  table: risks
+  record_id: 4
+  expected_severity: high
+  description: High/critical risk 4 ('Uncontrolled stormwater discharge') not reviewed
+    since 2026-04-14.
+- problem_code: risk_review_overdue_02
+  category: risk
+  table: risks
+  record_id: 49
+  expected_severity: high
+  description: High/critical risk 49 ('Design documentation error') not reviewed since
+    2026-05-20.
+- problem_code: asset_inspection_overdue_01
+  category: asset
+  table: assets
+  record_id: 13
+  expected_severity: medium
+  description: Asset AST-0013 ('Mobile Crane') inspection overdue since 2026-06-27.
+- problem_code: asset_inspection_overdue_02
+  category: asset
+  table: assets
+  record_id: 53
+  expected_severity: medium
+  description: Asset AST-0053 ('Excavator') inspection overdue since 2026-08-01.
+- problem_code: asset_inspection_overdue_03
+  category: asset
+  table: assets
+  record_id: 26
+  expected_severity: medium
+  description: Asset AST-0026 ('Scaffold Tower') inspection overdue since 2026-06-30.
+- problem_code: asset_inspection_overdue_04
+  category: asset
+  table: assets
+  record_id: 24
+  expected_severity: medium
+  description: Asset AST-0024 ('Concrete Vibrator') inspection overdue since 2026-06-30.
+- problem_code: recurring_incident_01
+  category: incident
+  table: incidents
+  record_id: 18
+  expected_severity: high
+  description: Incident 18 is part of a recurring safety incident pattern at 'Site
+    entrance' (group recurring_incident_group_01).
+- problem_code: recurring_incident_02
+  category: incident
+  table: incidents
+  record_id: 26
+  expected_severity: high
+  description: Incident 26 is part of a recurring safety incident pattern at 'Site
+    entrance' (group recurring_incident_group_01).
+- problem_code: recurring_incident_03
+  category: incident
+  table: incidents
+  record_id: 25
+  expected_severity: high
+  description: Incident 25 is part of a recurring safety incident pattern at 'Site
+    entrance' (group recurring_incident_group_01).
+- problem_code: outdated_document_01
+  category: document
+  table: documents
+  record_id: 26
+  expected_severity: medium
+  description: 'Document DOC-026 (''Hot Works Permit #26'') overdue for review since
+    2026-03-21.'
+- problem_code: outdated_document_02
+  category: document
+  table: documents
+  record_id: 83
+  expected_severity: medium
+  description: 'Document DOC-083 (''Working at Heights Permit #83'') overdue for review
+    since 2026-06-10.'
+- problem_code: poor_supplier_01
+  category: supplier
+  table: suppliers
+  record_id: 3
+  expected_severity: medium
+  description: Supplier 3 ('Precision Electrical Contractors') has a poor performance
+    rating (1.6).
+- problem_code: incomplete_field_report_01
+  category: field_report
+  table: field_reports
+  record_id: 85
+  expected_severity: low
+  description: 'Field report 85 is missing required fields: [''weather_conditions''].'
+- problem_code: incomplete_field_report_02
+  category: field_report
+  table: field_reports
+  record_id: 32
+  expected_severity: low
+  description: 'Field report 32 is missing required fields: [''supervisor_signoff'',
+    ''hazard_notes'', ''weather_conditions''].'
+- problem_code: incomplete_field_report_03
+  category: field_report
+  table: field_reports
+  record_id: 11
+  expected_severity: low
+  description: 'Field report 11 is missing required fields: [''supervisor_signoff''].'
+- problem_code: incomplete_field_report_04
+  category: field_report
+  table: field_reports
+  record_id: 119
+  expected_severity: low
+  description: 'Field report 119 is missing required fields: [''supervisor_signoff'',
+    ''weather_conditions'', ''hazard_notes''].'
+- problem_code: unresolved_complaint_01
+  category: complaint
+  table: complaints
+  record_id: 4
+  expected_severity: medium
+  description: Complaint 4 unresolved since 2026-07-14 (exceeds SLA).
+- problem_code: unresolved_complaint_02
+  category: complaint
+  table: complaints
+  record_id: 3
+  expected_severity: medium
+  description: Complaint 3 unresolved since 2026-07-08 (exceeds SLA).
