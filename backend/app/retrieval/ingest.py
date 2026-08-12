@@ -12,7 +12,7 @@ import pathlib
 from dataclasses import dataclass
 
 import yaml
-from sqlalchemy import select
+from sqlalchemy import select, delete
 from sqlalchemy.orm import Session
 
 from app.core.config import get_settings

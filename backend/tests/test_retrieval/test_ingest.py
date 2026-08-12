@@ -27,11 +27,12 @@ It applies to nothing real.
 
 def _fake_embed(texts: list[str]) -> list[list[float]]:
     """Fast fake embedder for tests — avoids loading the real ~90MB model.
-    Returns a distinct-but-deterministic 4-dim vector per text (dimension
-    doesn't matter for these tests since we're not doing vector search
-    here, just checking rows get created correctly).
+    Returns a distinct-but-deterministic 384-dim vector per text (must match
+    kb_chunks.embedding's fixed Vector(384) column — pgvector enforces the
+    dimension at insert time, even though these tests don't do vector search
+    and don't care what the values actually are).
     """
-    return [[float(len(t)), 0.0, 0.0, 0.0] for t in texts]
+    return [[float(len(t)), *([0.0] * 383)] for t in texts]
 
 
 @pytest.fixture()
