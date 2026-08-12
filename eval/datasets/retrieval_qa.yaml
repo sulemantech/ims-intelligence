@@ -1,0 +1,45 @@
+# Retrieval evaluation set: each question has a known-correct source
+# document from the 48-document knowledge base. Used by retrieval_eval.py
+# to score hit-rate@k and MRR — i.e. "does the real retrieve() pipeline
+# actually surface the right document for a realistic question."
+qa_pairs:
+  - question: "What is required before working at heights on site?"
+    expected_document_code: WI-002
+  - question: "How often must high or critical risks be reviewed?"
+    expected_document_code: PRC-005
+  - question: "What is the target resolution time for a client complaint?"
+    expected_document_code: PRC-011
+  - question: "What is the minimum baseline PPE required on all sites?"
+    expected_document_code: WI-006
+  - question: "What must happen before excavation work commences?"
+    expected_document_code: WI-003
+  - question: "What is the process for evaluating a new supplier?"
+    expected_document_code: PRC-006
+  - question: "What happens when an asset inspection is overdue?"
+    expected_document_code: PRC-012
+  - question: "How should hazardous substances be stored and handled?"
+    expected_document_code: WI-004
+  - question: "How should a recurring incident pattern be handled during investigation?"
+    expected_document_code: PRC-004
+  - question: "What items are checked during a weekly site safety inspection?"
+    expected_document_code: CHK-001
+  - question: "What pre-start checks are required before operating mobile plant?"
+    expected_document_code: WI-005
+  - question: "How does SouthernBuild schedule and conduct internal audits?"
+    expected_document_code: PRC-002
+  - question: "What evidence demonstrates ISO 45001 conformance for hazard identification and risk assessment?"
+    expected_document_code: AMG-003
+  - question: "What should be reported about training compliance at Management Review?"
+    expected_document_code: AMG-005
+  - question: "What defines a critical non-conformance versus a minor one?"
+    expected_document_code: AMG-007
+  - question: "What must be confirmed about a subcontractor before they start work on site?"
+    expected_document_code: PRC-014
+  - question: "What is the company's policy on preventing environmental pollution?"
+    expected_document_code: POL-003
+  - question: "How is a corrective action prioritised and when is it considered overdue?"
+    expected_document_code: PRC-003
+  - question: "What fields are required on a daily field report?"
+    expected_document_code: CHK-008
+  - question: "What is the company's approach to integrating quality, safety and environmental management?"
+    expected_document_code: POL-004
