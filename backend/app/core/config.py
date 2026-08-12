@@ -22,7 +22,11 @@ class Settings(BaseSettings):
     jwt_expires_minutes: int = 60 * 8
 
     ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "qwen3"
+    # gemma3:1b for now — much faster on CPU-only hardware than qwen3 (which
+    # is an ~8B "thinking" model, too slow for a fast dev loop here). We'll
+    # switch back to qwen3 (or another tool-calling-capable model) for the
+    # Stage 5/6 agent, since gemma3:1b doesn't support tool calling.
+    ollama_model: str = "gemma3:1b"
 
     embedding_model_name: str = "sentence-transformers/all-MiniLM-L6-v2"
     reranker_model_name: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
