@@ -6,6 +6,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api.router import api_router
 from app.core.config import get_settings
 from app.core.logging import configure_logging, get_logger
+from app.db.session import SessionLocal
+from app.retrieval.cache import rebuild_cache
 
 settings = get_settings()
 configure_logging(settings.environment)
@@ -15,6 +17,11 @@ logger = get_logger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     logger.info("startup", environment=settings.environment)
+    db = SessionLocal()
+    try:
+        rebuild_cache(db)
+    finally:
+        db.close()
     yield
     logger.info("shutdown")
 

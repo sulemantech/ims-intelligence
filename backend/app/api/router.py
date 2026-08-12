@@ -5,6 +5,7 @@ from app.api.routers import (
     assets,
     audits,
     auth,
+    chat,
     clients,
     company,
     complaints,
@@ -35,5 +36,6 @@ for module in (
     field_reports,
     audits,
     complaints,
+    chat,
 ):
     api_router.include_router(module.router)

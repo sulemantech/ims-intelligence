@@ -12,8 +12,13 @@ DEMO_USERS = {
 
 
 @pytest.fixture(scope="session")
-def client() -> TestClient:
-    return TestClient(app)
+def client():
+    # Must be used as a context manager for FastAPI's startup lifespan to
+    # run (that's what calls rebuild_cache() to populate the in-memory BM25
+    # index) — a bare TestClient(app) never fires it, silently leaving
+    # retrieval broken until the first real deploy caught it.
+    with TestClient(app) as test_client:
+        yield test_client
 
 
 @pytest.fixture()
