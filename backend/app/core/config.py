@@ -22,11 +22,13 @@ class Settings(BaseSettings):
     jwt_expires_minutes: int = 60 * 8
 
     ollama_base_url: str = "http://localhost:11434"
-    # gemma3:1b for now — much faster on CPU-only hardware than qwen3 (which
-    # is an ~8B "thinking" model, too slow for a fast dev loop here). We'll
-    # switch back to qwen3 (or another tool-calling-capable model) for the
-    # Stage 5/6 agent, since gemma3:1b doesn't support tool calling.
+    # gemma3:1b for plain (non-tool-calling) chat — Stage 4's /api/chat.
+    # Much faster on CPU-only hardware than qwen3 (an ~8B "thinking" model).
     ollama_model: str = "gemma3:1b"
+    # qwen2.5:3b-instruct for the agent — needs real tool-calling support,
+    # which gemma3:1b doesn't have. Smaller and non-"thinking", so much
+    # faster than qwen3 despite also supporting tools.
+    agent_ollama_model: str = "qwen2.5:3b-instruct"
 
     embedding_model_name: str = "sentence-transformers/all-MiniLM-L6-v2"
     reranker_model_name: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
